@@ -1,0 +1,6 @@
+NEXSIS PROJECT
+
+1. Zipi klasore cikarin, start.bat dosyasina cift tiklayin.
+2. Shopier, Discord, fiyat ve yorumlar: config.js
+3. Yayinlamak icin tum dosyalari statik hostinge yukleyin.
+Ucuncu taraf: Three.js (MIT). Harita: github.com/multitheftauto/mtasa-blue (haklar sahiplerine aittir).

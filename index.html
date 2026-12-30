@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nexsis Project | MTA:SA Cheat</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="brand" href="#home"><img class="logo" alt=""><span>NEXSIS PROJECT<small>MTA:SA CHEAT</small></span></a>
+<nav><a href="#home">HOME</a><a href="#products">PRODUCTS</a><a href="#feedbacks">FEEDBACKS</a><a href="#support">SUPPORT</a></nav>
+<button id="cartBtn" aria-label="Cart"><svg viewBox="0 0 24 24" width="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h2l2.5 11h10L20 7H6"/><circle cx="9" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg><b id="count">0</b></button></header>
+<canvas id="fx" aria-hidden="true"></canvas><div id="bar"></div><main>
+<section id="home"><div class="copy"><img class="logo big" alt="Nexsis Cheat logo">
+<h1>NEXSIS PROJECT</h1><h2>MTA:SA CHEAT</h2><p>Next Generation Gaming Experience.</p>
+<div><a class="btn" href="#products">EXPLORE PRODUCTS</a><a class="btn ghost" href="#support">SUPPORT</a></div>
+<ul class="facts"><li>MTA External available</li><li>75 TL per week</li><li>No account needed</li></ul></div>
+<figure class="shot"><img src="assets/menu.jpg" alt="Nexsis in-game menu"><figcaption>MTA External in-game menu. Click to enlarge.</figcaption></figure>
+</section>
+<section id="showcase"><div class="pin"><canvas id="stage" aria-label="MTA External menu"></canvas>
+<div class="slogan"><h2>NEXSIS PROJECT</h2><b>#1 CHEAT</b><p>One menu for aim, visuals and player tools.</p><a class="btn" href="#products">Get MTA External</a></div></div></section>
+<section id="products"><h3>Products</h3><p class="lead">Nexsis products for Multi Theft Auto: San Andreas.</p>
+<div class="tools"><input id="search" type="search" placeholder="Search products" aria-label="Search products"><select id="cat" aria-label="Category"><option value="">All Products</option><option>MTA:SA</option></select></div>
+<div id="grid"></div><p id="none" class="empty" hidden>No products match your search.</p></section>
+<div class="wall"><p>Los Santos’tan Las Venturas’a</p></div>
+<section id="inside"><h3>Inside the menu</h3><p class="lead">Screens from MTA External. Click an image to enlarge.</p><div class="gallery"><figure class="d-menu"><img src="assets/d-menu.jpg" alt="Full menu" loading="lazy"><figcaption>Full menu</figcaption></figure><figure class="d-esp"><img src="assets/d-esp.jpg" alt="Player overlay" loading="lazy"><figcaption>Player overlay</figcaption></figure><figure class="d-aim"><img src="assets/d-aim.jpg" alt="Aim settings" loading="lazy"><figcaption>Aim settings</figcaption></figure></div></section>
+<section id="community"><canvas id="flag" role="link" tabindex="0" aria-label="Join our Discord"></canvas><div><h3>Join the Discord</h3><p class="lead">Updates, announcements and ticket support in one place.</p><a class="btn join" target="_blank" rel="noopener">Join Discord</a></div></section>
+<section id="how"><h3>How to buy</h3><ol class="steps"><li><b>Pick your product</b>MTA External, billed weekly.</li><li><b>Pay on Shopier</b>Checkout happens on Shopier’s page.</li><li><b>Need help?</b>Contact us through Discord support.</li></ol></section>
+<section id="feedbacks"><h3>Feedbacks</h3><div id="reviews"></div></section>
+<section id="support"><h3>Support</h3><p>Need help with a purchase or setup? Reach us on Discord.</p>
+<button class="btn" id="discord">Discord support</button><p id="contact"></p>
+<details><summary>Which product is available?</summary><p>Only MTA External is available right now. Internal and Spoofer are coming soon.</p></details>
+<details><summary>How much is it?</summary><p>MTA External costs 75 TL per week.</p></details>
+<details><summary>How do I pay?</summary><p>Payment is completed on Shopier. This site never collects card details and needs no account.</p></details></section>
+</main>
+<footer><a class="brand" href="#home"><img class="logo" alt=""><span>NEXSIS PROJECT<small>MTA:SA CHEAT</small></span></a><a href="#products">Products</a><a href="#support">Support</a><a href="#feedbacks">Feedbacks</a><span id="social"></span><small>© <span id="year"></span> Nexsis Project. Not affiliated with MTA or Rockstar Games.</small></footer>
+<dialog id="modal" aria-labelledby="mt"><button class="x" aria-label="Close">✕</button>
+<div class="buygrid"><div>
+<div class="thumb"><img src="assets/menu.jpg" alt="Nexsis menu"></div>
+<h4 id="mt">MTA EXTERNAL</h4><p class="muted">Premium MTA:SA External Edition.</p>
+<dl><dt>Category</dt><dd>MTA:SA</dd><dt>Availability</dt><dd class="ok">In stock</dd><dt>License period</dt><dd>1 week</dd></dl>
+<h5>Menu sections</h5><ul class="mods"><li>Aim assist</li><li>Visual helpers</li><li>Extra options</li><li>Player</li><li>System</li></ul>
+</div><aside><div class="flow"><span class="on">1 Review</span><span>2 Payment</span><span>3 Ticket</span></div><h5>Order summary</h5>
+<div class="line"><span>MTA External, weekly</span><span class="unit"></span></div>
+<div class="line total"><span>Total</span><span class="price"></span></div>
+<label class="agree"><input type="checkbox" id="agree"> I have checked my order: MTA External, 1 week.</label>
+<button class="btn buy" disabled>Continue to Shopier</button><button class="btn ghost add">Add to cart</button>
+<ol><li>Review your order</li><li>Pay on Shopier’s page</li><li>Open a ticket on Discord and send your receipt</li></ol><a class="btn ghost join" target="_blank" rel="noopener">Open Discord</a>
+<p class="muted">This site never collects card details and needs no account.</p></aside></div></dialog>
+<dialog id="cart"><button class="x" aria-label="Close">✕</button><h4>Cart</h4><div id="items"></div></dialog>
+<dialog id="zoom"><button class="x" aria-label="Close">✕</button><img src="assets/menu.jpg" alt="Nexsis in-game menu"></dialog>
+<a class="hang join" target="_blank" rel="noopener"><i></i><span>DISCORD<small>Join us</small></span></a>
+<div id="toast" role="status"></div>
+<script src="assets/three.min.js"></script><script src="assets/bg.js"></script><script src="config.js"></script><script src="assets/menu.js"></script><script src="app.js"></script><script src="fx.js"></script><script src="show.js"></script></body></html>
