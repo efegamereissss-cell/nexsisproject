@@ -6,6 +6,6 @@ const CONFIG = {
   EMAIL: "",               // e.g. support@yourdomain.com
   SOCIAL: { Discord: "", YouTube: "" },
   LOGO: "assets/logo.png", // official logo
-  PRICE: 75,               // TL, per week
+  PRICE: 120,              // TL, per week
   REVIEWS: []              // real reviews only: {name:"", stars:5, text:""}
 };
